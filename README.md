@@ -1,16 +1,47 @@
-# React + Vite
+# Nike Landing Page Clone 👟
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A beautiful, modern, and fully responsive Nike product landing page built with React and Tailwind CSS.
 
-Currently, two official plugins are available:
+**🔗 [Live Demo: View the Website Here](https://nike-landing-page-self-kappa.vercel.app/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+## 📖 Overview
+This project is a frontend UI/UX clone designed to showcase modern web development practices. It features a clean, mobile-first design, custom typography, and interactive elements. The goal of this project was to master utility-first styling with Tailwind CSS and component-based architecture using React.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Key Features
+* **Fully Responsive Design:** Seamlessly adapts to desktop, tablet, and mobile screens.
+* **Modern UI/UX:** Clean layout, consistent spacing, and custom color palettes (including Nike's signature coral red).
+* **Interactive Hero Section:** Dynamic state management allows users to select and preview different shoe models.
+* **Custom Typography:** Integrated Google Fonts (`Montserrat` and `Palanquin`) for a polished look.
+* **Optimized Performance:** Blazing fast development and production builds powered by Vite.
 
-## Expanding the ESLint configuration
+## 🛠️ What I Used to Build This
+* **React.js** - For creating the interactive website components.
+* **Tailwind CSS** - For styling the website quickly and making it responsive for mobile phones.
+* **Vite** - To make the development environment run super fast.   
+* **Vercel** - To host the live website for free.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 How to Run This on Your Computer
+
+If you want to download my code and run it on your own machine, open your terminal and type these commands one by one:
+
+1. Download the code:
+`git clone https://github.com/MalhotraSuvansh/Nike-landing-page.git`
+
+2. Open the project folder:
+`cd nike-landing-page`
+
+3. Install the required tools:
+`npm install`
+
+4. Start the local server:
+`npm run dev`
+
+## 📂 How My Code is Organized
+To make the code clean and easy to read, I split it up:
+* `src/components`: Contains small, reusable pieces like buttons and shoe cards.
+* `src/sections`: Contains the big layout blocks like the Hero section and the Footer.
+* `src/constants`: Contains all the raw text and image links in one place so the main code isn't messy.
+
+---
+*Tutorial Credit: Built by following the JavaScript Mastery Tailwind course.*
